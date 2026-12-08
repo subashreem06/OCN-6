@@ -141,8 +141,7 @@ print(f"Noise Figure      : {noise_figure[-1]:.2f} dB")
 print(f"ASE Noise Power   : {ase_power[-1]:.2e} W")
 ```
 ## TABULATION
-<img width="1280" height="705" alt="image" src="https://github.com/user-attachments/assets/43a67a6b-4cab-47a3-9534-c6953960c991" />
-
+<img width="1600" height="841" alt="WhatsApp Image 2026-12-08 at 11 27 05 PM" src="https://github.com/user-attachments/assets/d0f1684a-a1d3-4efa-ac4f-2964e6da9208" />
 
 ## Output
 <img width="609" height="393" alt="image" src="https://github.com/user-attachments/assets/e09de393-a25d-4bf0-8f5c-1e690f0ac66d" />
